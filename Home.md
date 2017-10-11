@@ -5,4 +5,4 @@ THANX :+1:
 
 You can find all configuration instructions here
 
-Start with Server configuration
+Start with Server setup
