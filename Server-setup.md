@@ -1,4 +1,4 @@
-# **All instructions bellow is meant to be used with Ubuntu!!!   Tested with Ubuntu 16.04 LTS**
+# **All instructions bellow meant to be used with Ubuntu!!!   Tested with Ubuntu 16.04 LTS**
 
 Let's start!
 
@@ -72,6 +72,7 @@ To add freeradius to startup`
 ## Install PHP
 
 `add-apt-repository ppa:ondrej/php`
+
 Press enter
 
 `apt-get update`
