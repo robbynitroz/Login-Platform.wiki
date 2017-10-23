@@ -116,7 +116,7 @@ change as below
 
 `# create a unix domain socket to listen on`
 
-`unixsocket /tmp/redis.sock`
+`unixsocket /var/run/redis/redis.sock`
 
 `# set permissions for the socket`
 
