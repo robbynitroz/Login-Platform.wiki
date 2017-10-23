@@ -97,6 +97,7 @@ start redis
 add redis to startup
 
 `update-rc.d redis-server enable`
+
 `update-rc.d redis-server defaults`
 
 change Redis config to work with UNIX socket  (faster then over TCP, we need because we have 3000 users every day)
@@ -106,15 +107,19 @@ change Redis config to work with UNIX socket  (faster then over TCP, we need bec
 change as below
 
 `# 0 = do not listen on a port`
+
 `port 0`
 
 `# listen on localhost only`
+
 `bind 127.0.0.1`
 
 `# create a unix domain socket to listen on`
+
 `unixsocket /tmp/redis.sock`
 
 `# set permissions for the socket`
+
 `unixsocketperm 755`
 
 Save and exit
