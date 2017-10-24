@@ -120,7 +120,7 @@ change as below
 
 `# set permissions for the socket`
 
-`unixsocketperm 755`
+`unixsocketperm 777`
 
 Save and exit
 
