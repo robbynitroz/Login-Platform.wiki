@@ -1,4 +1,4 @@
-# NGINX vitual block example
+
 
  server {
 
