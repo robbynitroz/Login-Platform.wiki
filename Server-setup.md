@@ -137,7 +137,7 @@ restart redis
 
 `service redis-server restart`
 
-Install Node.JS
+## Install Node.JS
 
 `curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -`
 
