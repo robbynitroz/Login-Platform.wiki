@@ -1,4 +1,4 @@
-Dear developer who are going to develop this system after me please don't screw up things !!!
+Dear developer who are going to develop this system after me please don't screw things up !!!
 
 THANX :+1: 
 
