@@ -1,4 +1,4 @@
-# **All instructions below meant to be used with Ubuntu!!!   Tested with Ubuntu 16.04 LTS**
+# **All instructions below tested on Ubuntu 16.04 LTS**
 
 Let's start!
 
